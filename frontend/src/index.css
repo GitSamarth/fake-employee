@@ -1,0 +1,26 @@
+@import "tailwindcss";
+body {
+  color: #211e32;
+  background: radial-gradient(#ddd6c9 1px, transparent 1px) 0 0 / 18px 18px #fff9ea;
+  font-family: Arial, sans-serif;
+}
+#root { display:grid; align-items:center; min-height:100svh }
+h1 span { color:#673bd4 }
+.paper, .primary { border:2px solid #211e32; box-shadow:4px 5px #211e32 }
+.paper { background:white; padding:clamp(16px,5vw,26px); border-radius:22px }
+button,label { font-weight:700 }
+button { cursor:pointer }
+button[aria-pressed=true] { background:#ffdb68; box-shadow:0 0 0 2px #211e32 }
+input,.primary { display:block; width:100%; border-radius:12px; padding:13px }
+input { border:2px solid #cdc9d6; margin:6px 0 20px; font-weight:400 }
+.primary { background:#6639d8; color:white; font-size:18px; box-shadow:2px 3px #211e32 }
+.primary:active { transform:translateY(2px); box-shadow:none }
+.note { margin:14px 0; padding:12px; border-radius:12px; background:#eee8ff; font-weight:700; overflow-wrap:anywhere }
+.choice { display:block; width:100%; text-align:left; padding:10px; margin-top:8px; border:1px solid #ddd; border-radius:12px; overflow-wrap:anywhere }
+.selectable { background:#f6f3ff; border:2px solid #6639d8 }
+button:disabled { cursor:default }
+.primary:disabled { opacity:.55 }
+th,td { padding-right:6px }
+@media(max-height:760px) { main { padding-block:14px } }
+input[type=checkbox] { width:18px; height:18px; margin:0; accent-color:#6639d8 }
+.picked { background:#e0f8e7; border:2px solid #218250; color:#145832 }

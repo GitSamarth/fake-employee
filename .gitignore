@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env*
+__pycache__/
+.venv/
+!.env.example
+.vercel/
+.DS_Store
+.vscode/
+*.log
+*.pyc

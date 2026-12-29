@@ -1,0 +1,202 @@
+[
+  {
+    "category": "Workplace communication disaster",
+    "answer": "You send a complaint about your manager to the official office group.",
+    "choices": [
+      "You reply to the entire company asking for a charger.",
+      "You send a complaint about your manager to the official office group.",
+      "You send a client a sticker meant for a friend.",
+      "You share your grocery list in the project chat."
+    ]
+  },
+  {
+    "category": "Client demo trouble",
+    "answer": "The Wi-Fi dies during a client demo.",
+    "choices": [
+      "The projector stops working during a client demo.",
+      "Your laptop crashes during a client demo.",
+      "The Wi-Fi dies during a client demo.",
+      "Your manager joins the client demo halfway through."
+    ]
+  },
+  {
+    "category": "Video call chaos",
+    "answer": "You give a brilliant speech and realise you were muted the whole time.",
+    "choices": [
+      "You give a brilliant speech and realise you were muted the whole time.",
+      "You sing along to a song with your microphone on.",
+      "You spend a minute talking to the wrong meeting room.",
+      "You deliver the presentation with a kitten filter on."
+    ]
+  },
+  {
+    "category": "Lunch break mystery",
+    "answer": "Your labelled lunch box is empty except for a thank-you note.",
+    "choices": [
+      "Your lunch box contains someone else's salad.",
+      "You find three identical lunch boxes with your name on them.",
+      "You discover your lunch is still frozen solid.",
+      "Your labelled lunch box is empty except for a thank-you note."
+    ]
+  },
+  {
+    "category": "Calendar confusion",
+    "answer": "You accidentally schedule the daily stand-up for 3 a.m.",
+    "choices": [
+      "You book a meeting that repeats every ten minutes.",
+      "You invite the entire company to your dentist appointment.",
+      "You schedule two team lunches at the same time.",
+      "You accidentally schedule the daily stand-up for 3 a.m."
+    ]
+  },
+  {
+    "category": "Office celebration",
+    "answer": "The birthday cake arrives with the Wi-Fi password written in icing.",
+    "choices": [
+      "The birthday cake arrives with last year's date on it.",
+      "The birthday cake arrives with the company address on it.",
+      "The birthday cake arrives with the Wi-Fi password written in icing.",
+      "The birthday cake arrives with the order instructions on top."
+    ]
+  },
+  {
+    "category": "Printer trouble",
+    "answer": "The printer produces 100 copies of your one-page leave request.",
+    "choices": [
+      "The printer produces 100 copies of your one-page leave request.",
+      "The printer turns your spreadsheet into a wall-sized poster.",
+      "The printer prints your presentation entirely in pink.",
+      "The printer cuts off the last line of every page."
+    ]
+  },
+  {
+    "category": "Working from home",
+    "answer": "Your cat walks across the keyboard and sends a message to the CEO.",
+    "choices": [
+      "Your doorbell plays a song during the CEO's speech.",
+      "Your cat walks across the keyboard and sends a message to the CEO.",
+      "Your smart speaker answers a question meant for the CEO.",
+      "Your neighbour starts drilling during your call with the CEO."
+    ]
+  },
+  {
+    "category": "Screen sharing surprise",
+    "answer": "Everyone sees your search for how to look busy at work.",
+    "choices": [
+      "Everyone sees your search for how to look busy at work.",
+      "Everyone sees your shopping cart full of rubber ducks.",
+      "Everyone sees your unfinished resignation letter.",
+      "Everyone sees your ranking of office biscuits."
+    ]
+  },
+  {
+    "category": "Coffee machine crisis",
+    "answer": "The machine dispenses coffee before you put a cup under it.",
+    "choices": [
+      "The machine fills your cup with hot water instead of coffee.",
+      "The machine refuses to stop adding milk.",
+      "The machine dispenses coffee before you put a cup under it.",
+      "The machine asks for a software update before every cup."
+    ]
+  },
+  {
+    "category": "First day mix-up",
+    "answer": "You spend the morning attending orientation for a different company.",
+    "choices": [
+      "You mistake the company founder for another new starter.",
+      "You spend the morning attending orientation for a different company.",
+      "You spend an hour trying to open the wrong locker.",
+      "You introduce yourself to the same colleague four times."
+    ]
+  },
+  {
+    "category": "Deadline panic",
+    "answer": "You email the client a file called FINAL_final_reallyfinal_9.",
+    "choices": [
+      "You send the client a document full of blank pages.",
+      "You send the client a spreadsheet with every row hidden.",
+      "You email the client a link that expired yesterday.",
+      "You email the client a file called FINAL_final_reallyfinal_9."
+    ]
+  },
+  {
+    "category": "Team photo trouble",
+    "answer": "The camera timer catches everyone running into position.",
+    "choices": [
+      "The camera focuses perfectly on a plant instead of the team.",
+      "The photographer crops the entire back row out.",
+      "The camera timer catches everyone running into position.",
+      "The flash makes everyone close their eyes."
+    ]
+  },
+  {
+    "category": "Out-of-office surprise",
+    "answer": "Your automatic reply says you will return in 2099.",
+    "choices": [
+      "Your automatic reply directs every question back to you.",
+      "Your automatic reply says you will return in 2099.",
+      "Your automatic reply contains a recipe for noodles.",
+      "Your automatic reply announces a holiday you cancelled."
+    ]
+  },
+  {
+    "category": "Meeting room mix-up",
+    "answer": "Two teams arrive and both have a confirmed booking for the same room.",
+    "choices": [
+      "Two teams arrive and both have a confirmed booking for the same room.",
+      "Your team books a room in an office 800 kilometres away.",
+      "Your team books a one-person booth for twelve people.",
+      "Your meeting room has been converted into a storage cupboard."
+    ]
+  },
+  {
+    "category": "Office delivery",
+    "answer": "A single pencil arrives in a box big enough for a fridge.",
+    "choices": [
+      "The office receives 40 left-handed scissors by mistake.",
+      "A delivery arrives addressed only to the person in blue.",
+      "The courier delivers a desk with no legs.",
+      "A single pencil arrives in a box big enough for a fridge."
+    ]
+  },
+  {
+    "category": "Team outing",
+    "answer": "The team bus leaves while the organiser is counting everyone outside.",
+    "choices": [
+      "The team arrives at a picnic spot on its closing day.",
+      "The team packs lunch but forgets all the plates.",
+      "The team votes for a beach trip and ends up at a lake.",
+      "The team bus leaves while the organiser is counting everyone outside."
+    ]
+  },
+  {
+    "category": "Presentation surprise",
+    "answer": "The slide deck still says Insert inspiring quote here.",
+    "choices": [
+      "The slide deck still says Insert inspiring quote here.",
+      "The slide deck plays applause after every slide.",
+      "The slide deck opens on the thank-you page.",
+      "The slide deck changes fonts every three seconds."
+    ]
+  },
+  {
+    "category": "Office costume day",
+    "answer": "You arrive dressed as a dinosaur and discover costume day is tomorrow.",
+    "choices": [
+      "You arrive in the same superhero costume as your manager.",
+      "You arrive dressed as a dinosaur and discover costume day is tomorrow.",
+      "You cannot fit your costume through the office door.",
+      "Your inflatable costume slowly deflates during a meeting."
+    ]
+  },
+  {
+    "category": "Team chat mix-up",
+    "answer": "You accidentally start a group video call while trying to send a thumbs-up.",
+    "choices": [
+      "You accidentally pin a sandwich photo as the group announcement.",
+      "You accidentally rename the project chat Weekend Plans.",
+      "You accidentally start a group video call while trying to send a thumbs-up.",
+      "You accidentally send the same voice note six times."
+    ]
+  }
+]
