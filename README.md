@@ -277,7 +277,9 @@ For detailed instructions, refer to the [Deployment Guide](docs/deploy.md).
 [![GitHub](https://img.shields.io/badge/GitHub-GitSamarth-181717?style=for-the-badge&logo=github)](https://github.com/GitSamarth)
 
 ---
+## 🎮 Live Demo
 
+[![Play Now](https://img.shields.io/badge/Play_Now-Fake_Employee-6C3CE0?style=for-the-badge)](https://fake-employee.vercel.app)
 ⭐ If you enjoyed this project, consider giving it a star!
 
 **Think fast. Bluff smart. Trust nobody.** 🎭
